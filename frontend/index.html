@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EDITH AI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+
+<!-- LOADING SCREEN -->
+
+<div id="loadingScreen">
+
+<div class="edith">EDITH</div>
+
+<div class="dots">
+<div class="dot"></div>
+<div class="dot"></div>
+<div class="dot"></div>
+</div>
+
+</div>
+
+<div class="loading-bar-container">
+<div class="loading-bar"></div>
+</div>
+
+
+
+<!-- CHAT APP -->
+
+<div id="chatApp">
+
+<div class="sidebar">
+<h2>EDITH AI</h2>
+</div>
+
+
+<div class="chat-container">
+
+<div class="messages" id="messages"></div>
+
+
+<!-- PREVIEW AREA -->
+
+<div id="preview"></div>
+
+
+<!-- INPUT AREA -->
+
+<div class="input-area">
+
+<div class="input-box">
+
+<button onclick="startVoice()" class="icon-btn">🎤</button>
+
+<button onclick="openCamera()" class="icon-btn">📷</button>
+
+<button onclick="uploadFile()" class="icon-btn">📎</button>
+
+<input id="input" placeholder="Ask EDITH anything…">
+
+<button onclick="send()" class="send">➤</button>
+
+</div>
+
+<input type="file" id="fileInput" hidden>
+
+<video id="camera" hidden autoplay></video>
+
+<canvas id="canvas" hidden></canvas>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
